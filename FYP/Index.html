@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantique - Beauty & Perfume</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Neonderthaw&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bg-music" autoplay loop muted>
+    <source src="lobby.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="index.html" class="logo home-link">Cantique</a>
+        <nav class="nav-menu">
+            <a href="about.html" class="nav-link">ABOUT US</a>
+            <div class="nav-dropdown">
+                <a href="#" class="nav-link">MAKEUPS</a>
+                <div class="dropdown-content">
+                    <a href="foundation.html">Foundation</a>
+                    <a href="lipmatte.html">Lipmatte</a>
+                    <a href="concealer.html">Concealer</a>
+                    <a href="blusher.html">Blusher</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="#" class="nav-link">PERFUMES</a>
+                <div class="dropdown-content">
+                    <a href="elianto.html">Elianto</a>
+                    <a href="yayaempire.html">Yaya Empire</a>
+                    <a href="sugarboom.html">Sugar Boom</a>
+                    <a href="perfumeparadise.html">Perfume Paradise</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Slider -->
+    <div class="hero-slider">
+        <div class="slider" id="slider">
+            <div class="slide" style="background-image: url('Slid1.png');"></div>
+            <div class="slide" style="background-image: url('Slid2.png');"></div>
+            <div class="slide" style="background-image: url('Slid3.png');"></div>
+        </div>
+        <button class="slider-arrow left-arrow" id="prevBtn">‹</button>
+        <button class="slider-arrow right-arrow" id="nextBtn">›</button>
+        <div class="dots-container" id="dotsContainer"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="white-content">
+</br></br>
+        <!-- Trending Section -->
+        <section class="product-grid-section">
+            <h2 class="section-title">HOT ITEMS</h2>
+            <div class="product-grid placeholder-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="lips3.png" alt="Lipmatte Flori Bloom">
+                    </div>
+                    <div class="product-info">
+                        <a href="lips3.html" class="product-title">Lipmatte Flori Bloom</a>
+                        <p class="brand">SOBELLA</p>
+                        <p class="price">RM45.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="found1.png" alt="Sunscreen foundation">
+                    </div>
+                    <div class="product-info">
+                        <a href="found1.html" class="product-title">Sunscreen foundation</a>
+                        <p class="brand">AlhaAlfa</p>
+                        <p class="price">RM49.90</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+</br></br>
+        <!-- Makeup Section -->
+        <section class="product-grid-section">
+            <h2 class="section-title">MAKEUP ESSENTIALS</h2>
+            <div class="product-grid placeholder-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="blush1.png" alt="Satin Finish Blush Stick">
+                    </div>
+                    <div class="product-info">
+                        <a href="blush1.html" class="product-title">Satin Finish Blush Stick</a>
+                        <p class="brand">AlhaAlfa</p>
+                        <p class="price">RM33.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="conc3.png" alt="Cubremi eraser concealer">
+                    </div>
+                    <div class="product-info">
+                        <a href="conc3.html" class="product-title">Cubremi eraser concealer</a>
+                        <p class="brand">Cubremi</p>
+                        <p class="price">RM45.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="lips2.png" alt="Lipmatte Timeless Edition">
+                    </div>
+                    <div class="product-info">
+                        <a href="lips2.html" class="product-title">Lipmatte Timeless Edition</a>
+                        <p class="brand">SOBELLA</p>
+                        <p class="price">RM40.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="found2.png" alt="Royal propolis luminous silk foundation">
+                    </div>
+                    <div class="product-info">
+                        <a href="found2.html" class="product-title">Royal propolis luminous silk foundation</a>
+                        <p class="brand">AlhaAlfa</p>
+                        <p class="price">RM59.90</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+</br></br>
+        <!-- Perfume Section -->
+        <section class="product-grid-section">
+            <h2 class="section-title">PERFUME ESSENTIALS</h2>
+            <div class="product-grid placeholder-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="elia1.png" alt="Elianto Tea Series Eau De Parfum">
+                    </div>
+                    <div class="product-info">
+                        <a href="elia1.html" class="product-title">Elianto Tea Series Eau De Parfum</a>
+                        <p class="brand">ELIANTO</p>
+                        <p class="price">RM79.90</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="yayae3.png" alt="Marshmallow">
+                    </div>
+                    <div class="product-info">
+                        <a href="yayae3.html" class="product-title">Marshmallow</a>
+                        <p class="brand">Yaya Empire</p>
+                        <p class="price">RM10.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="perf3.png" alt="For Her Exclusive Edition">
+                    </div>
+                    <div class="product-info">
+                        <a href="perf3.html" class="product-title">For Her Exclusive Edition</a>
+                        <p class="brand">Perfume Paradise</p>
+                        <p class="price">RM40.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="suga3.png" alt="Scandalous">
+                    </div>
+                    <div class="product-info">
+                        <a href="suga3.html" class="product-title">Scandalous</a>
+                        <p class="brand">Sugar Boom</p>
+                        <p class="price">RM39.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+</br></br>
+<!-- ✅ VIDEO CENTERED MIDDLE -->
+<section class="video-center-section">
+    <div class="video-center-container">
+        <video autoplay muted loop playsinline>
+            <source src="Alhavid.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</section>
+        <!-- Contact Us Flip Cards -->
+        <section class="product-grid-section">
+            <h2 class="section-title">CONTACT US</h2>
+            <div class="contact-container">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3>OUR NUMBER</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>+60 14 8382 362</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3>OUR EMAIL</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Cantique@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer-copyright">© 2026 Cantique. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
